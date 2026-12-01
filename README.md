@@ -1,6 +1,6 @@
 # Investment Research Papers
 
-This repository contains a collection of 12 investment research papers and analytical guides covering factor investing, thematic investing, alternative data, fund analysis, sustainability, faith-based investing, digital assets, and private markets.
+This repository contains a collection of 13 investment research papers and analytical guides covering factor investing, thematic investing, alternative data, AI-assisted research, fund analysis, sustainability, faith-based investing, digital assets, and private markets.
 
 ## Papers
 
@@ -12,6 +12,8 @@ This repository contains a collection of 12 investment research papers and analy
   Presents a methodology for constructing news-sentiment factors and examines their performance across global equity universes. Highlights the fast-decaying nature of sentiment signals and the importance of risk management.
 - **[Theme Retrieval on Natural Language](Theme-Retrieval-on-Natural-Language.pdf)** (14 pages)  
   Introduces Theme Retrieval on Natural Language (TRON), an NLP-based approach for identifying thematic funds by analyzing fund names and unstructured information such as prospectuses and marketing materials.
+- **[Scaling AI-Assisted Research](Scaling_AI_Assisted_Research.pdf)** (16 pages)  
+  Examines retrieval-augmented generation for investment research, including its limitations and the use of human and automated evaluations to assess generated content.
 
 ### Thematic and Secular Growth Investing
 
@@ -46,7 +48,7 @@ This repository contains a collection of 12 investment research papers and analy
 ## Topics at a Glance
 
 - **Factor investing:** capacity constraints, style-factor performance, fund-level attribution
-- **Natural language processing:** corporate filings, news sentiment, thematic tagging
+- **Natural language processing and AI:** corporate filings, news sentiment, thematic tagging, AI-assisted research
 - **Portfolio construction:** secular themes, ESG preferences, faith-based investing, optimization, rebalancing
 - **Alternative assets:** digital-asset exposure and private-company valuation
 - **Investment audiences:** individual investors, advisors, asset managers, and institutional researchers
