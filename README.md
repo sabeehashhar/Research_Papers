@@ -1,6 +1,6 @@
 # Investment Research Papers
 
-This repository contains a collection of 11 investment research papers and analytical guides covering factor investing, thematic investing, alternative data, fund analysis, sustainability, digital assets, and private markets.
+This repository contains a collection of 12 investment research papers and analytical guides covering factor investing, thematic investing, alternative data, fund analysis, sustainability, faith-based investing, digital assets, and private markets.
 
 ## Papers
 
@@ -33,6 +33,8 @@ This repository contains a collection of 11 investment research papers and analy
 
 - **[Sustainability-Driven Portfolio Construction](<Sustainability-Driven-Portfolio-Construction (2).pdf>)** (36 pages)  
   Evaluates ESG portfolio-construction approaches and a portfolio optimization engine across representative U.S. and European fund universes.
+- **[Faith-Based Investing](FaithBasedInvesting.pdf)** (14 pages)  
+  Examines Christian- and Shariah-values funds, including their investment screens, holdings, sector and factor exposures, and risk characteristics.
 
 ### Digital Assets and Private Markets
 
@@ -45,6 +47,6 @@ This repository contains a collection of 11 investment research papers and analy
 
 - **Factor investing:** capacity constraints, style-factor performance, fund-level attribution
 - **Natural language processing:** corporate filings, news sentiment, thematic tagging
-- **Portfolio construction:** secular themes, ESG preferences, optimization, rebalancing
+- **Portfolio construction:** secular themes, ESG preferences, faith-based investing, optimization, rebalancing
 - **Alternative assets:** digital-asset exposure and private-company valuation
 - **Investment audiences:** individual investors, advisors, asset managers, and institutional researchers
