@@ -6,39 +6,40 @@ This repository contains a collection of 11 investment research papers and analy
 
 ### Natural Language Processing and Alternative Data
 
-| Paper | Pages | Overview |
-|---|---:|---|
-| [Corporate Filings in the Age of Natural Language Processing](<Corporate-Filings-in-the-Age-of-Natural-Language-Processing (2).pdf>) | 24 | Builds a language-complexity factor from the business, risk factors, and MD&A sections of corporate disclosures. Examines whether filing complexity is associated with fund and investor outcomes. |
-| [News Sentiment Factor and Cross-Section of Equity Returns](News-Sentiment-Factor-and-Cross-Section-of-Equity-Returns.pdf) | 17 | Presents a methodology for constructing news-sentiment factors and examines their performance across global equity universes. Highlights the fast-decaying nature of sentiment signals and the importance of risk management. |
-| [Theme Retrieval on Natural Language](Theme-Retrieval-on-Natural-Language.pdf) | 14 | Introduces Theme Retrieval on Natural Language (TRON), an NLP-based approach for identifying thematic funds by analyzing fund names and unstructured information such as prospectuses and marketing materials. |
+- **[Corporate Filings in the Age of Natural Language Processing](<Corporate-Filings-in-the-Age-of-Natural-Language-Processing (2).pdf>)** (24 pages)  
+  Builds a language-complexity factor from the business, risk factors, and MD&A sections of corporate disclosures. Examines whether filing complexity is associated with fund and investor outcomes.
+- **[News Sentiment Factor and Cross-Section of Equity Returns](News-Sentiment-Factor-and-Cross-Section-of-Equity-Returns.pdf)** (17 pages)  
+  Presents a methodology for constructing news-sentiment factors and examines their performance across global equity universes. Highlights the fast-decaying nature of sentiment signals and the importance of risk management.
+- **[Theme Retrieval on Natural Language](Theme-Retrieval-on-Natural-Language.pdf)** (14 pages)  
+  Introduces Theme Retrieval on Natural Language (TRON), an NLP-based approach for identifying thematic funds by analyzing fund names and unstructured information such as prospectuses and marketing materials.
 
 ### Thematic and Secular Growth Investing
 
-| Paper | Pages | Overview |
-|---|---:|---|
-| [Theme Retrieval for Equities: Quantitative Approach for Equity Thematic Exposure Generation](<Theme Retrieval for Equities Quantitative Approach for Equity Thematic Exposure Generation.pdf>) | 17 | Describes a quantitative approach for identifying company exposure to investment themes across large equity universes using unstructured and disparate research sources. |
-| [Harnessing Secular Growth Themes Within Portfolios](Harnessing_Secular_Growth_Themes_Portfolios_FRES_EDIT_QR.pdf) | 23 | Examines how to incorporate global thematic equity funds into portfolios, including allocation ranges, rebalancing frequency, holding periods, risk considerations, and ESG overlap. |
+- **[Theme Retrieval for Equities: Quantitative Approach for Equity Thematic Exposure Generation](<Theme Retrieval for Equities Quantitative Approach for Equity Thematic Exposure Generation.pdf>)** (17 pages)  
+  Describes a quantitative approach for identifying company exposure to investment themes across large equity universes using unstructured and disparate research sources.
+- **[Harnessing Secular Growth Themes Within Portfolios](Harnessing_Secular_Growth_Themes_Portfolios_FRES_EDIT_QR.pdf)** (23 pages)  
+  Examines how to incorporate global thematic equity funds into portfolios, including allocation ranges, rebalancing frequency, holding periods, risk considerations, and ESG overlap.
 
 ### Fund Capacity and Factor Analysis
 
-| Paper | Pages | Overview |
-|---|---:|---|
-| [Determining Capacity Effects With Actively Managed Funds](Determining-Capacity-Effects-With-Actively-Managed-Funds.pdf) | 20 | Studies capacity constraints in actively managed U.S. equity funds. Examines how fund flows, liquidity, size, style, growth, and available alternatives affect the ability to sustain alpha. |
-| [Factor Profile Performance Analyzer Notebook](<Factor Profile Performance Analyzer Notebook.pdf>) | 11 | A guide to analyzing factor performance with seven style factors across global and regional universes, weighting schemes, sectors, estimation periods, and market regimes. |
-| [Treating Funds as a First-Class Citizen in Factor Models](Treating-Funds-as-a-First-Class-Citizen-in-Factor-Models.pdf) | 38 | Proposes a fund-level multifactor model that includes fund-specific attributes such as expense ratio, ratings, manager tenure, fund age, and firm assets under management. |
+- **[Determining Capacity Effects With Actively Managed Funds](Determining-Capacity-Effects-With-Actively-Managed-Funds.pdf)** (20 pages)  
+  Studies capacity constraints in actively managed U.S. equity funds. Examines how fund flows, liquidity, size, style, growth, and available alternatives affect the ability to sustain alpha.
+- **[Factor Profile Performance Analyzer Notebook](<Factor Profile Performance Analyzer Notebook.pdf>)** (11 pages)  
+  A guide to analyzing factor performance with seven style factors across global and regional universes, weighting schemes, sectors, estimation periods, and market regimes.
+- **[Treating Funds as a First-Class Citizen in Factor Models](Treating-Funds-as-a-First-Class-Citizen-in-Factor-Models.pdf)** (38 pages)  
+  Proposes a fund-level multifactor model that includes fund-specific attributes such as expense ratio, ratings, manager tenure, fund age, and firm assets under management.
 
 ### Portfolio Construction and Sustainability
 
-| Paper | Pages | Overview |
-|---|---:|---|
-| [Sustainability-Driven Portfolio Construction](<Sustainability-Driven-Portfolio-Construction (2).pdf>) | 36 | Evaluates ESG portfolio-construction approaches and a portfolio optimization engine across representative U.S. and European fund universes. |
+- **[Sustainability-Driven Portfolio Construction](<Sustainability-Driven-Portfolio-Construction (2).pdf>)** (36 pages)  
+  Evaluates ESG portfolio-construction approaches and a portfolio optimization engine across representative U.S. and European fund universes.
 
 ### Digital Assets and Private Markets
 
-| Paper | Pages | Overview |
-|---|---:|---|
-| [Intended and Unintended Crypto Exposures](<Intended and Unintended Crypto Exposures.pdf>) | 23 | Develops a framework for identifying direct and tangential crypto exposure in funds and public companies, while discussing inflation hedging, volatility, regulation, custody, and liquidity. |
-| [What Are Unicorns Worth?](What-Are-Unicorns-Worth-.pdf) | 22 | Presents a mark-to-model approach for estimating the daily value of venture capital-backed private companies and addresses the lack of reliable private-market benchmarks. |
+- **[Intended and Unintended Crypto Exposures](<Intended and Unintended Crypto Exposures.pdf>)** (23 pages)  
+  Develops a framework for identifying direct and tangential crypto exposure in funds and public companies, while discussing inflation hedging, volatility, regulation, custody, and liquidity.
+- **[What Are Unicorns Worth?](What-Are-Unicorns-Worth-.pdf)** (22 pages)  
+  Presents a mark-to-model approach for estimating the daily value of venture capital-backed private companies and addresses the lack of reliable private-market benchmarks.
 
 ## Topics at a Glance
 
